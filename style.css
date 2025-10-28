@@ -1,0 +1,52 @@
+body{
+   margin: auto;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(217, 34, 34);    
+}
+.navbar {
+  
+    display: flex;
+    text-decoration:none;   
+}
+.navbar li{
+    list-style-type: none;
+    padding: 15px;
+    display: flex;     
+}
+.navbar li a{
+    text-decoration: none;
+    color: white;
+}
+.bg{
+    background-image: url(image/personne.jpg);
+    height: 60vh;
+    background-size: cover;
+}
+.bienvenu{
+    font-size: 2rem;
+    margin-top: 1%;
+    color: red;
+}
+.navbar ul li a:hover{
+    background-color: rgb(8, 8, 30);
+}
+.fr{
+    background: none;
+}
+.test1{
+    height:12vh;
+    background-color: brown;
+
+}
+.test2{
+height: 12vh;
+background-color: yellow;
+margin-left: 6px;
+margin-bottom: 6px;
+border: 1px solid black;
+border-radius: 9%;
+padding: 12px;
+}
